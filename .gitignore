@@ -1,0 +1,10 @@
+.env
+venv/
+*.npy
+*.pt
+DEAM/
+DEAM_audio/
+DEAM_audio.zip
+DEAM_Annotations.zip
+__pycache__/
+.ipynb_checkpoints/
